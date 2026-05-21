@@ -1,0 +1,20 @@
+{
+  "name": "apphibridas",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --outfile=www/js/index.js --platform=browser",
+    "start": "live-server www --no-browser"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.3.4",
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/preferences": "^8.0.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.3.4",
+    "@types/node": "^25.9.1",
+    "live-server": "^1.2.0",
+    "typescript": "^5.4.5"
+  }
+}
